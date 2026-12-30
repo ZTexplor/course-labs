@@ -1,0 +1,40 @@
+# Keil MDK / C51 build outputs
+Objects/
+Listings/
+DebugConfig/
+build/
+*.o
+*.d
+*.crf
+*.dep
+*.axf
+*.hex
+*.bin
+*.elf
+*.map
+*.lst
+*.m51
+*.lnp
+*.obj
+*.iex
+*.sct
+*.build_log.htm
+*.uvgui.*
+*.uvguix.*
+*.uvopt
+*.uvoptx
+*.uvproj.bak
+*.uvprojx.bak
+*.__i
+*.scvd
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Downloaded toolchains or archives
+toolchain/
+*.zip
+*.rar
